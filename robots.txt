@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+# Test site. Allow crawling once moved to myturningpage.com
