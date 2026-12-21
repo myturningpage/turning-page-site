@@ -159,3 +159,15 @@ details p { margin: 14px 0 0; color: #333; }
   section { padding: 80px 6vw; }
   .brand img { height: 48px; }
 }
+
+/* Deposit */
+.deposit { background: var(--soft); text-align: center; }
+.deposit-inner { max-width: 900px; margin: 0 auto; }
+.deposit-inner > p { max-width: 640px; margin-left: auto; margin-right: auto; }
+.pay-options { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 40px; }
+.pay-card { background: var(--paper); border: 1px solid var(--line); padding: 40px 30px; }
+.pay-card h3 { margin-bottom: 8px; }
+.pay-card address { font-style: normal; margin-bottom: 10px; }
+.pay-card .button { margin: 14px 0 6px; }
+.pay-note { font-size: 13px; color: var(--muted); margin: 8px 0 0; }
+@media (max-width: 900px) { .pay-options { grid-template-columns: 1fr; } }
